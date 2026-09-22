@@ -1,3 +1,5 @@
+🔗 **[Live Dashboard](https://ecommerce-sales-analytics-g7r3uuz3txjzs573if9sqb.streamlit.app/)**
+
 # Retail / E-Commerce Sales Analytics (Olist Dataset)
 
 An end-to-end exploratory data analysis of 100k+ orders from the Brazilian e-commerce platform Olist (2016–2018), uncovering business-relevant insights around revenue, geography, customer retention, and seller performance — presented through a static analysis notebook and an interactive Streamlit dashboard.
