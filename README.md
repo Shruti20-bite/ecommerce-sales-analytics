@@ -17,7 +17,7 @@ An end-to-end exploratory data analysis of 100k+ orders from the Brazilian e-com
 
 - **Revenue Drivers:** Health & Beauty leads all categories in revenue (R$1.44M), followed by Watches/Gifts and Bed/Bath/Table.
 - **Growth Trend:** Monthly revenue grew ~4-5x from early 2017 through mid-2018, showing healthy platform growth.
-- **Geographic Concentration:** São Paulo alone generates nearly as much revenue as the next two states (Rio de Janeiro and Minas Gerais) combined.
+- **Geographic Concentration:** "São Paulo generates about 1.5 times as much revenue as the next two states, Rio de Janeiro and Minas Gerais, combined."
 - **Delivery Speed vs. Satisfaction:** The strongest finding — 1-star reviews average 19.1 days delivery vs. 10.2 days for 5-star reviews, showing a clear link between logistics speed and customer happiness.
 - **Payment Preferences:** Credit card dominates (75% of orders), followed by boleto (20%), a Brazil-specific bank transfer method.
 - **Customer Segmentation (RFM):** The median customer places only 1 order — Olist is dominated by one-time buyers. The "At Risk (High Value)" segment alone represents R$4.68M in historical revenue from customers who haven't purchased recently, the single largest opportunity for win-back campaigns.
